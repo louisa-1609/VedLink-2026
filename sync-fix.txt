@@ -1,1 +1,5 @@
 Fixing sync issue
+improve sync reliability.
+refractor( sync):improve data synchronization handling.
+added validation checks.
+test (sync):add validation for sync functionality
